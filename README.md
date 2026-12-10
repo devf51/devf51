@@ -1,10 +1,9 @@
 Hi, I'm an IT student 👋 call me **RippleDev**
 
 ## My Tech Stack
-<img src="https://skillicons.dev/icons?i=ts,rust,postgres" />
+<img src="https://skillicons.dev/icons?i=ts,rust,postgres" height="48" />
+<img src="assets/claude.svg" height="48" />
 
 ## My Tools
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,figma" />
-
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker," />
 
