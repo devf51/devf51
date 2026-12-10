@@ -1,6 +1,3 @@
-<h1 align="center">Hi 👋 I'm F</h1>
-<p align="center"><b>IT Student · Aspiring Full-Stack Developer</b></p>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,rust,py&perline=4" />
 </p>
