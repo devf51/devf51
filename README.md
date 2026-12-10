@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">Hi 👋 I'm F</h1>
+<p align="center"><b>IT Student · Aspiring Full-Stack Developer</b></p>
 
-<!--
-**devf51/devf51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,rust,py&perline=4" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT student who loves building web apps and systems.
+Currently working with **TypeScript (Next.js)** and **Rust**, using **Python** on the side,
+and building my workflow with **Claude Code**.
+
+- 🌍 Based in Thailand
+- 🌱 Learning: Rust, system design
+- 🛠️ Building: my own projects with Claude Code
+- 📫 Contact: you@email.com
+- 🤝 Open to collaborating on web projects
+
+![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+
+## Skills 💪
+<img src="https://skillicons.dev/icons?i=ts,rust,py" />
